@@ -1,0 +1,100 @@
+
+/* ===================================
+   GLOBAL STYLING
+=================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===================================
+   THANK YOU CONTAINER
+=================================== */
+
+.thankyou-container {
+    background: white;
+
+    padding: 45px 35px;
+    width: 100%;
+    max-width: 450px;
+
+    text-align: center;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* ===================================
+   MAIN HEADING
+=================================== */
+
+h1 {
+    color: #315b3b;
+    font-size: 34px;
+
+    margin-bottom: 15px;
+}
+
+/* ===================================
+   PARAGRAPH
+=================================== */
+
+p {
+    color: #555555;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* ===================================
+   HOME BUTTON
+=================================== */
+
+a {
+    display: inline-block;
+
+    background: #315b3b;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 13px 28px;
+    border-radius: 6px;
+
+    margin-top: 20px;
+
+    transition: background 0.3s;
+}
+
+a:hover {
+    background: #23452d;
+}
+
+/* ===================================
+   MOBILE RESPONSIVENESS
+=================================== */
+
+@media (max-width: 480px) {
+
+    .thankyou-container {
+        padding: 35px 22px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+}
