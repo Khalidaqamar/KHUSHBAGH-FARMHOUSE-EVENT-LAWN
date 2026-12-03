@@ -397,7 +397,7 @@
 		}
 
 		.elementor-56 .elementor-element.elementor-element-73f09bb iframe {
-			height: 356px;
+			height: 450px;
 		}
 
 		@media(max-width:1024px) {
@@ -1007,6 +1007,26 @@
 .elementor-56 .kb-hours li { display: flex; gap: 16px; line-height: 1.5; }
 .elementor-56 .kb-hours li span:first-child { width: 110px; }
 
+/* Header: shorter black menu bar + green phone banner (change 70px to make it taller/shorter) */
+.elementor-186 .elementor-element.elementor-element-2a93da8 { grid-template-rows: 70px; align-items: stretch; }
+.elementor-186 .elementor-element.elementor-element-691b40c,
+.elementor-186 .elementor-element.elementor-element-b0ff672,
+.elementor-186 .elementor-element.elementor-element-d216c4e {
+  height: 70px;
+  min-height: 0 !important;
+}
+.elementor-186 .elementor-element.elementor-element-1968257 { align-items: center; }
+.elementor-186 .elementor-element.elementor-element-ca8cf20,
+.elementor-186 .elementor-element.elementor-element-97b9af5 { margin-block-end: 0 !important; }
+.elementor-186 .elementor-element.elementor-element-ca8cf20 .elementor-icon { font-size: 28px !important; }
+.elementor-186 .elementor-element.elementor-element-ca8cf20 .elementor-icon svg { height: 28px !important; width: 28px; }
+.elementor-186 .elementor-element.elementor-element-97b9af5 h1 { font-size: 24px; line-height: 1.2; margin: 0; }
+
+/* Hero banner (green grass image with "Contact Us"): compressed. Change the two spacer sizes to adjust height */
+.elementor-56 .elementor-element.elementor-element-e1367aa { --spacer-size: 100px !important; }
+.elementor-56 .elementor-element.elementor-element-e3b2587 > .elementor-widget-container { margin: 0 !important; }
+.elementor-56 .elementor-element.elementor-element-eda1279 { --spacer-size: 50px !important; }
+
 /* Footer: floating WhatsApp icon was covering the phone number (icon is now inline in the number line) */
 .elementor-25 .elementor-element.elementor-element-f92632f { display: none !important; }
 
@@ -1359,11 +1379,11 @@
 									<!-- FIX: "Optional" email no longer has required -->
 									<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50">
 										<input size="1" type="email" name="Email" id="form-field-email"
-											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Email (Optional)">
+											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Email *" required="required">
 									</div>
 									<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-phone elementor-col-50">
 										<input size="1" type="text" name="Phone Number" id="form-field-phone"
-											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Phone Number *" required>
+											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Phone Number *" required="required">
 									</div>
 
 									<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-eventtype elementor-col-100 elementor-field-required">
@@ -1375,7 +1395,7 @@
 											</div>
 											<!-- FIX: placeholder option is disabled so "required" really works -->
 											<select name="Event Type" id="form-field-eventtype" class="elementor-field-textual elementor-size-sm" required>
-												<option value="" disabled selected>Event Type</option>
+												<option value="" disabled selected>Event Type *</option>
 												<option value="Ameen Ceremonies">Ameen Ceremonies</option>
 												<option value="Annual Dinners">Annual Dinners</option>
 												<option value="Aqeeqa">Aqeeqa</option>
@@ -1411,13 +1431,13 @@
 									<!-- CHANGED: plain text-style box, user types the number himself (no spinner arrows) -->
 									<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-guests elementor-col-100 elementor-field-required">
 										<input type="text" inputmode="numeric" pattern="[0-9]*" name="Number of Guest(s)" id="form-field-guests"
-											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Number of Guests" required>
+											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Number of Guests *" required="required">
 									</div>
 
 									<!-- CHANGED: text input so flatpickr calendar can open on click -->
 									<div class="elementor-field-type-date elementor-field-group elementor-column elementor-field-group-eventdate elementor-col-100 elementor-field-required">
 										<input type="text" name="Event Date" id="form-field-eventdate"
-											class="elementor-field elementor-size-sm elementor-field-textual elementor-date-field" placeholder="Event Date" autocomplete="off" required>
+											class="elementor-field elementor-size-sm elementor-field-textual elementor-date-field" placeholder="Event Date *" autocomplete="off" required="required">
 									</div>
 
 									<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-message elementor-col-100">
@@ -1457,7 +1477,7 @@
 				<div class="elementor-widget-container">
 					<div class="elementor-custom-embed">
 						<iframe loading="lazy"
-							src="https://maps.google.com/maps?q=290-A%2C%20U.E.T%20Cooperative%20Housing%20Society%2C%20College%20Road%2C%20Lahore&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near"
+							src="https://maps.google.com/maps?q=31.4049297,74.2691831&amp;ll=31.4033,74.2689&amp;hl=en&amp;t=m&amp;z=17&amp;output=embed&amp;iwloc=near"
 							title="290-A, U.E.T Cooperative Housing Society, College Road, Lahore"
 							aria-label="290-A, U.E.T Cooperative Housing Society, College Road, Lahore"></iframe>
 					</div>
