@@ -2847,6 +2847,38 @@
 			max-height: 280px;
 		}
 	</style>
+
+	<style id="about-banner-fix">
+/* About banner: height follows the text */
+.elementor-51 .elementor-element.elementor-element-58bd10f {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 120px 0 !important;
+}
+
+/* Remove the spacers that created the empty space */
+.elementor-51 .elementor-element-49f1b4e,
+.elementor-51 .elementor-element-0555b2c {
+  display: none !important;
+}
+
+/* Remove the negative margin that pulled the text up */
+.elementor-51 .elementor-element.elementor-element-3ac574f > .elementor-widget-container {
+  margin: 0 !important;
+}
+.elementor-51 .elementor-element-3ac574f h1 {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .elementor-51 .elementor-element.elementor-element-58bd10f { padding: 45px 0 !important; }
+}
+</style>
+
 </head>
 
 <body
@@ -3876,6 +3908,7 @@
 		</div>
 
 	</div>
+	<link rel="stylesheet" href="/responsive.css">
 </body>
 
 </html>

@@ -1,0 +1,316 @@
+/* Khush Bagh - responsive.css */
+
+/* ===== Header, Home, Footer ===== */
+@media (max-width: 1024px) {
+  body { overflow-x: hidden; }
+  .elementor img, .elementor iframe, .elementor video { max-width: 100%; }
+
+  /* Header */
+  .elementor-186 .elementor-element-fe6c295 { --margin-top: 0px; --padding-top: 10px; align-items: center; }
+  .elementor-186 .elementor-element-184e09e > .elementor-widget-container { margin: 0 !important; }
+  .elementor-186 .elementor-element-9bf6344 { display: none !important; }
+  .elementor-186 .elementor-element-2a93da8 { display: block !important; }
+  .elementor-186 .elementor-element:is(.elementor-element-691b40c, .elementor-element-b0ff672, .elementor-element-d216c4e, .elementor-element-1968257) {
+    --margin-left: 0px; --margin-right: 0px; margin: 0 !important; width: 100% !important;
+  }
+  .elementor-186 .elementor-element-1968257 > .e-con-inner { display: flex; justify-content: center; align-items: center; gap: 10px; }
+  .elementor-186 :is(.elementor-element-ca8cf20, .elementor-element-97b9af5, .elementor-element-7ece18b) > .elementor-widget-container { margin: 0 !important; }
+  .elementor-186 .elementor-element-ca8cf20 .elementor-icon { font-size: 22px; }
+  .elementor-186 .elementor-element-ca8cf20 svg { height: 22px; }
+  .elementor-186 .elementor-element-97b9af5 h1 { font-size: 20px; margin: 0; }
+  .elementor-186 .elementor-element-7ece18b { width: 100%; }
+  .elementor-186 .elementor-menu-toggle { color: #fff; fill: #fff; font-size: 26px; padding: 8px; }
+
+  /* Home */
+  .elementor-82 .elementor-element:is(.elementor-element-f8d23b5, .elementor-element-37aa615, .elementor-element-54ac5e6, .elementor-element-a68ae85) {
+    --margin-top: 0px; --margin-left: 0px; margin: 0 !important; width: 100%;
+  }
+  .elementor-82 :is(.elementor-element-301c509, .elementor-element-a53c86b, .elementor-element-accedb1, .elementor-element-a1a9512, .elementor-element-bbff0f9, .elementor-element-72de027, .elementor-element-46f91aa) > .elementor-widget-container {
+    margin: 0 !important;
+  }
+  .elementor-82 .elementor-element-6aa6611 { --spacer-size: 160px; }
+  .elementor-82 .elementor-element-a68ae85 { --min-height: 250px; justify-content: center; align-items: center; }
+  .elementor-82 .elementor-element:is(.elementor-element-9283972, .elementor-element-ed1a4ca) { --min-height: 0px; }
+  .elementor-82 .elementor-element:is(.elementor-element-3df4828, .elementor-element-54ac5e6) { --e-con-grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .elementor-82 .elementor-element-54ac5e6 img { width: 100%; height: auto !important; }
+  .elementor-82 input, .elementor-82 select { width: 100% !important; box-sizing: border-box; }
+
+  /* Footer */
+  .elementor-25 .elementor-element-09f2d14 { --e-con-grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .elementor-25 .elementor-element-18c7eeb { --e-con-grid-template-columns: minmax(0, 1fr); }
+  .elementor-25 .elementor-element:is(.elementor-element-d1a2de6, .elementor-element-d168862) {
+    position: static !important; width: 100% !important; max-width: 100%; text-align: center;
+  }
+  .elementor-25 :is(.elementor-element-d1a2de6, .elementor-element-d168862) > .elementor-widget-container { margin: 0 !important; }
+  .elementor-25 .elementor-element-d1a2de6 p { text-align: center !important; }
+  .elementor-25 .elementor-element-f92632f { display: none !important; }
+}
+
+@media (max-width: 767px) {
+  .elementor-82 .elementor-element:is(.elementor-element-3df4828, .elementor-element-54ac5e6, .elementor-element-9283972),
+  .elementor-25 .elementor-element-09f2d14 { --e-con-grid-template-columns: minmax(0, 1fr); }
+  #kb-box img { max-width: 94vw; }
+}
+
+/* ===== About, Services, Moments, Contact ===== */
+@media (max-width: 1024px) {
+  .elementor-51 .elementor-element-58bd10f { min-height: 0 !important; height: auto !important; padding: 80px 16px !important; }
+  .elementor-51 :is(.elementor-element-b8d5a96, .elementor-element-8dd6347) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .elementor-51 .elementor-element-b732d55 { position: relative !important; top: auto !important; left: auto !important; margin: 0 !important; }
+
+  .elementor-54 :is(.elementor-element-951f5c3, .elementor-element-e1776c3) { min-height: 0 !important; height: auto !important; }
+  .elementor-54 .elementor-element-838af9b { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+
+  .elementor-55 .elementor-element-1285b06 { min-height: 0 !important; height: auto !important; }
+  .elementor-55 .elementor-element-fd03434 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+
+  .elementor-56 .elementor-element-dc72784 { min-height: 0 !important; height: auto !important; }
+  .elementor-56 .elementor-element-cb40d96 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 24px; }
+  .elementor-56 .elementor-element-441e273 { width: 100% !important; max-width: 100% !important; }
+  .elementor-56 :is(input, select, textarea) { width: 100% !important; box-sizing: border-box; }
+}
+
+@media (max-width: 767px) {
+  .elementor-51 .elementor-element-58bd10f { padding: 45px 16px !important; }
+  .elementor-51 :is(.elementor-element-b8d5a96, .elementor-element-8dd6347) { grid-template-columns: minmax(0, 1fr) !important; }
+  .elementor-51 .elementor-image-box-wrapper { display: flex; flex-direction: column; }
+
+  .elementor-54 .elementor-element-951f5c3 { padding: 45px 16px !important; }
+  .elementor-54 .elementor-element-838af9b { grid-template-columns: minmax(0, 1fr) !important; }
+
+  .elementor-55 .elementor-element-1285b06 { padding: 45px 16px !important; }
+  #kb-lb .kb-stage { padding: 48px 52px 8px; }
+  #kb-lb :is(.kb-prev, .kb-next) { width: 38px; height: 38px; }
+
+  .elementor-56 .elementor-element-dc72784 { padding: 45px 16px !important; }
+  .elementor-56 .elementor-element-cb40d96 { grid-template-columns: minmax(0, 1fr) !important; }
+  .elementor-56 .elementor-field-group:is(.elementor-col-50, .elementor-col-100) { width: 100%; }
+  .elementor-56 .kb-hours li { flex-wrap: wrap; }
+}
+
+@media (max-width: 390px) {
+  .elementor-55 .elementor-element-fd03434 { grid-template-columns: minmax(0, 1fr) !important; }
+}
+@media (max-width: 1024px) {
+  /* logo poora dikhe */
+  html body .elementor-186 .elementor-element-fe6c295 {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 12px 10px !important;
+  }
+  html body .elementor-186 .elementor-element-184e09e {
+    flex: 0 0 auto !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+  html body .elementor-186 .elementor-element-184e09e img {
+    display: block;
+    width: 220px !important;
+    height: auto !important;
+    margin: 0 auto;
+  }
+
+  /* header poori width */
+  html body .elementor-186 :is(.elementor-element-453f90f, .elementor-element-2a93da8) {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* heading center */
+  html body .elementor-82 .e-089e811-461ec06 {
+    width: 100%;
+    text-align: center !important;
+    padding: 0 12px;
+  }
+}
+/* ===== About: Testimonials text heading ke neeche (har screen) ===== */
+html body .elementor-51 .elementor-element-811164a {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px;
+}
+html body .elementor-51 .elementor-element:is(.elementor-element-74590f1, .elementor-element-a015b8a) {
+  width: 100%;
+  margin: 0 !important;
+}
+html body .elementor-51 .elementor-element-74590f1 > .elementor-widget-container {
+  margin: 24px 0 0 !important;
+}
+html body .elementor-51 .elementor-element-a015b8a > .elementor-widget-container {
+  margin: 0 !important;
+}
+
+/* ===== About: mobile aur tablet ===== */
+@media (max-width: 1024px) {
+  html body .elementor-51 .elementor-element-b8d5a96 {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    gap: 16px;
+  }
+  html body .elementor-51 .elementor-element-b732d55 {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  html body .elementor-51 :is(.elementor-element-16c8e73, .elementor-element-165d3cf, .elementor-element-b732d55) > .elementor-widget-container {
+    margin: 0 !important;
+  }
+  html body .elementor-51 :is(.elementor-element-7742b13, .elementor-element-fb0ebc7) {
+    --spacer-size: 20px;
+  }
+  html body .elementor-51 .elementor-element-8dd6347 {
+    min-height: 0 !important;
+    grid-template-rows: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  html body .elementor-51 :is(.elementor-element-8dd6347, .elementor-element-f62a781) {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* ===== Contact: Get In Touch + Working Hours ===== */
+@media (max-width: 1024px) {
+  html body .elementor-56 .elementor-element-db16c61 {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px;
+    width: 100%;
+  }
+  html body .elementor-56 .elementor-element:is(.elementor-element-b042927, .elementor-element-cc9a324) {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+  html body .elementor-56 .elementor-element:is(.elementor-element-b042927, .elementor-element-cc9a324) > .elementor-widget-container {
+    margin: 0 !important;
+    padding: 0 12px !important;
+    text-align: center;
+  }
+
+  /* Working Hours: din aur time ek line mein */
+  html body .elementor-56 .kb-hours {
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-size: 15px;
+  }
+  html body .elementor-56 .kb-hours li {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0 0 8px !important;
+  }
+  html body .elementor-56 .kb-hours li span {
+    width: auto !important;
+    min-width: 0 !important;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 374px) {
+  html body .elementor-56 .kb-hours { font-size: 13px; }
+}
+
+/* ===== Menu: saare links seedhay ===== */
+@media (max-width: 1024px) {
+  html body .elementor-186 .elementor-element-7ece18b :is(.elementor-menu-toggle, .elementor-nav-menu--dropdown) {
+    display: none !important;
+  }
+  html body .elementor-186 .elementor-element-7ece18b .elementor-nav-menu--main {
+    display: block !important;
+  }
+  html body .elementor-186 .elementor-element-7ece18b ul.elementor-nav-menu {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px;
+    margin: 0;
+  }
+  html body .elementor-186 .elementor-element-7ece18b .elementor-nav-menu--main .elementor-item {
+    padding: 8px 12px !important;
+    font-size: 13px;
+    line-height: 1.4;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 20px;
+  }
+  html body .elementor-186 .elementor-element-7ece18b .elementor-nav-menu--main .elementor-item-active {
+    background: #009900;
+    border-color: #009900;
+    color: #fff !important;
+  }
+}
+
+/* ===== Home: Project Gallery title + images on one background ===== */
+html body .elementor-82 :is(.elementor-element-a68ae85, .elementor-element-37aa615) {
+  --min-height: 0px;
+  min-height: 0 !important;
+  height: auto !important;
+  width: 100% !important;
+  margin: 0 !important;
+  background-color: #111 !important;
+  background-image: url("/wp-content/uploads/2026/11/f8575421-6b88-4ded-9572-65670bfa3aee.png") !important;
+}
+html body .elementor-82 .elementor-element-a68ae85::before {
+  display: none !important;
+}
+html body .elementor-82 .elementor-element-a68ae85 {
+  padding: 32px 12px 8px !important;
+  align-items: center;
+}
+html body .elementor-82 .elementor-element-a1a9512 > .elementor-widget-container {
+  margin: 0 !important;
+  text-align: center;
+}
+html body .elementor-82 .elementor-element-37aa615 {
+  padding: 8px 12px 32px !important;
+}
+html body .elementor-82 .elementor-element-54ac5e6 {
+  background: transparent !important;
+  width: 100% !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* ===== Footer menu: single column on mobile/tablet ===== */
+@media (max-width: 1024px) {
+  html body .elementor-25 .elementor-element-dbb98fb :is(.elementor-menu-toggle, .elementor-nav-menu--dropdown) {
+    display: none !important;
+  }
+  html body .elementor-25 .elementor-element-dbb98fb .elementor-nav-menu--main {
+    display: block !important;
+  }
+  html body .elementor-25 .elementor-element-dbb98fb > .elementor-widget-container {
+    margin: 0 !important;
+  }
+  html body .elementor-25 .elementor-element-dbb98fb ul.elementor-nav-menu {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+  }
+  html body .elementor-25 .elementor-element-dbb98fb .elementor-nav-menu--main .elementor-item {
+    color: #fff !important;
+    padding: 8px 0 !important;
+  }
+  html body .elementor-25 .elementor-element-dbb98fb .elementor-nav-menu--main .elementor-item-active {
+    color: #61ce70 !important;
+  }
+}
+
+/* ===== ADDED: WhatsApp icon in footer ===== */
+html body .elementor-25 .elementor-element-db99f42 a[href*="wa.me"]:not(:has(svg))::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  vertical-align: middle;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%2325D366' d='M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z'/%3E%3C/svg%3E") center / contain no-repeat;
+}

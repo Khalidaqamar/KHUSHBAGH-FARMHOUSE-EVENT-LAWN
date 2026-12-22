@@ -3583,6 +3583,44 @@
 		</div>
 
 	</div>
+
+	<style>
+  .elementor-54 .elementor-image-box-img a,
+  .elementor-54 .elementor-image-box-title a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+  }
+  .elementor-54 .elementor-image-box-img a:hover img { opacity: .9; }
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var boxes = document.querySelectorAll('.elementor-element-838af9b .elementor-image-box-wrapper');
+  boxes.forEach(function (box) {
+    var title = box.querySelector('.elementor-image-box-title');
+    var name = title ? title.textContent.trim() : 'Our work';
+
+    var img = box.querySelector('.elementor-image-box-img img');
+    if (img && !img.closest('a')) {
+      var imgLink = document.createElement('a');
+      imgLink.href = '/moments/';
+      imgLink.setAttribute('aria-label', name + ' – view moments');
+      img.parentNode.insertBefore(imgLink, img);
+      imgLink.appendChild(img);
+    }
+
+    if (title && !title.querySelector('a')) {
+      var titleLink = document.createElement('a');
+      titleLink.href = '/moments/';
+      titleLink.innerHTML = title.innerHTML;
+      title.innerHTML = '';
+      title.appendChild(titleLink);
+    }
+  });
+});
+</script>
+<link rel="stylesheet" href="/responsive.css">
 </body>
 
 </html>

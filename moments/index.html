@@ -2549,6 +2549,38 @@
 			max-height: 280px;
 		}
 	</style>
+
+	<style id="moments-banner-fix">
+/* Moments banner: height follows the text */
+.elementor-55 .elementor-element.elementor-element-1285b06 {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 120px 0 !important;
+}
+
+/* Remove the spacers that created the empty space */
+.elementor-55 .elementor-element-9434c94,
+.elementor-55 .elementor-element-8564f39 {
+  display: none !important;
+}
+
+/* Remove the negative margin that pulled the text up */
+.elementor-55 .elementor-element.elementor-element-25335a5 > .elementor-widget-container {
+  margin: 0 !important;
+}
+.elementor-55 .elementor-element-25335a5 h1 {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .elementor-55 .elementor-element.elementor-element-1285b06 { padding: 45px 0 !important; }
+}
+</style>
+
 </head>
 
 <body
@@ -3483,6 +3515,125 @@
 		</div>
 
 	</div>
+
+	<style>
+  .elementor-element-fd03434 img { cursor: zoom-in; transition: transform .25s; }
+  .elementor-element-fd03434 img:hover { transform: scale(1.03); }
+
+  #kb-lb { position: fixed; inset: 0; z-index: 99999; background: rgba(0,0,0,.94);
+    display: none; flex-direction: column; align-items: center; justify-content: center; }
+  #kb-lb.open { display: flex; }
+  #kb-lb .kb-stage { position: relative; display: flex; align-items: center; justify-content: center;
+    width: 100%; flex: 1; min-height: 0; padding: 56px 70px 8px; box-sizing: border-box; }
+  #kb-lb img { max-width: 100%; max-height: 100%; object-fit: contain;
+    box-shadow: 0 10px 40px rgba(0,0,0,.6); transition: opacity .25s; }
+  #kb-lb img.fade { opacity: 0; }
+  #kb-lb button { background: rgba(255,255,255,.12); color: #fff; border: 0; cursor: pointer;
+    border-radius: 50%; width: 46px; height: 46px; font-size: 22px; line-height: 46px; padding: 0; }
+  #kb-lb button:hover { background: #009900; }
+  #kb-lb .kb-prev, #kb-lb .kb-next { position: absolute; top: 50%; transform: translateY(-50%); }
+  #kb-lb .kb-prev { left: 12px; }
+  #kb-lb .kb-next { right: 12px; }
+  #kb-lb .kb-close { position: absolute; top: 10px; right: 12px; font-size: 28px; }
+  #kb-lb .kb-play { position: absolute; top: 10px; left: 12px; font-size: 18px; }
+  #kb-lb .kb-count { color: #fff; font: 600 15px/1 Roboto, Arial, sans-serif; padding: 10px 0 16px; }
+  @media (max-width: 767px) {
+    #kb-lb .kb-stage { padding: 56px 8px 8px; }
+    #kb-lb .kb-prev, #kb-lb .kb-next { width: 38px; height: 38px; line-height: 38px; font-size: 18px; }
+  }
+</style>
+
+<div id="kb-lb" role="dialog" aria-modal="true" aria-label="Photo gallery">
+  <button type="button" class="kb-play" aria-label="Pause slideshow">&#10074;&#10074;</button>
+  <button type="button" class="kb-close" aria-label="Close">&times;</button>
+  <div class="kb-stage">
+    <button type="button" class="kb-prev" aria-label="Previous photo">&#10094;</button>
+    <img id="kb-lb-img" alt="Khush Bagh event photo">
+    <button type="button" class="kb-next" aria-label="Next photo">&#10095;</button>
+  </div>
+  <div class="kb-count" id="kb-lb-count"></div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var photos = Array.from(document.querySelectorAll('.elementor-element-fd03434 img'));
+  if (!photos.length) return;
+
+  var box = document.getElementById('kb-lb');
+  var big = document.getElementById('kb-lb-img');
+  var count = document.getElementById('kb-lb-count');
+  var playBtn = box.querySelector('.kb-play');
+  var current = 0, timer = null, playing = true, DELAY = 4000;
+
+  function src(i) { return photos[(i + photos.length) % photos.length].src; }
+
+  function show(i) {
+    current = (i + photos.length) % photos.length;
+    big.classList.add('fade');
+    setTimeout(function () {
+      big.src = src(current);
+      big.classList.remove('fade');
+    }, 150);
+    count.textContent = (current + 1) + ' / ' + photos.length;
+    new Image().src = src(current + 1);   /* preload next photo */
+  }
+
+  function start() {
+    stop();
+    if (playing) timer = setInterval(function () { show(current + 1); }, DELAY);
+  }
+  function stop() { clearInterval(timer); timer = null; }
+
+  function open(i) {
+    box.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    big.src = src(i); current = i;
+    count.textContent = (current + 1) + ' / ' + photos.length;
+    start();
+  }
+  function close() {
+    box.classList.remove('open');
+    document.body.style.overflow = '';
+    stop();
+  }
+  function go(n) { show(current + n); start(); }
+
+  photos.forEach(function (p, i) { p.addEventListener('click', function () { open(i); }); });
+
+  box.querySelector('.kb-close').onclick = close;
+  box.querySelector('.kb-prev').onclick = function () { go(-1); };
+  box.querySelector('.kb-next').onclick = function () { go(1); };
+  playBtn.onclick = function () {
+    playing = !playing;
+    playBtn.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+    playBtn.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+    playing ? start() : stop();
+  };
+
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target.classList.contains('kb-stage')) close();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') go(-1);
+    if (e.key === 'ArrowRight') go(1);
+    if (e.key === ' ') { e.preventDefault(); playBtn.click(); }
+  });
+
+  /* swipe on phones */
+  var x0 = null;
+  box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1);
+    x0 = null;
+  });
+});
+</script>
+<link rel="stylesheet" href="/responsive.css">
 </body>
 
 </html>

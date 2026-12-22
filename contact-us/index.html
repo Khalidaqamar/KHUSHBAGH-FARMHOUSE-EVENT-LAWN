@@ -8,7 +8,7 @@
 	<title>CONTACT US – KHUSHBAGH FARMHOUSE &amp; EVENT LAWN</title>
 	<meta name="robots" content="max-image-preview:large">
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
-	<link rel="stylesheet" href="thank-you.css">
+	
 
 	<style id="wp-img-auto-sizes-contain-inline-css">
 		img:is([sizes=auto i], [sizes^="auto," i]) {
@@ -951,6 +951,34 @@
 
 	<!-- KEEP THIS LAST so the layout fix overrides everything above -->
 	<style id="contact-fix-css">
+		/* Contact banner: height follows the text */
+.elementor-56 .elementor-element.elementor-element-dc72784 {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 120px 0 !important;
+}
+
+/* Remove the spacers that created the empty space */
+.elementor-56 .elementor-element-e1367aa,
+.elementor-56 .elementor-element-eda1279 {
+  display: none !important;
+}
+
+/* Remove the negative margin that pulled the text up */
+.elementor-56 .elementor-element.elementor-element-e3b2587 > .elementor-widget-container {
+  margin: 0 !important;
+}
+.elementor-56 .elementor-element-e3b2587 h1 {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .elementor-56 .elementor-element.elementor-element-dc72784 { padding: 45px 0 !important; }
+}
 /* ===== Contact page fix: no negative margins, everything flows naturally ===== */
 
 /* Two columns: info on the left, form on the right */
@@ -1366,6 +1394,15 @@
 											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Phone Number *" required>
 									</div>
 
+									<div
+									class="elementor-field-type-date elementor-field-group elementor-column elementor-field-group-field_6be2404 elementor-col-100 elementor-field-required">
+
+									<input type="date" name="Event Date" id="form-field-field_6be2404"
+										class="elementor-field elementor-size-sm  elementor-field-textual elementor-date-field"
+										placeholder="Event Date" required="required"
+										pattern="[0-9]{4}-[0-9]{2}-[0-9]{2}">
+								</div>
+
 									<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-eventtype elementor-col-100 elementor-field-required">
 										<div class="elementor-field elementor-select-wrapper remove-before ">
 											<div class="select-caret-down-wrapper">
@@ -1414,12 +1451,6 @@
 											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="Number of Guests" required>
 									</div>
 
-									<!-- CHANGED: text input so flatpickr calendar can open on click -->
-									<div class="elementor-field-type-date elementor-field-group elementor-column elementor-field-group-eventdate elementor-col-100 elementor-field-required">
-										<input type="text" name="Event Date" id="form-field-eventdate"
-											class="elementor-field elementor-size-sm elementor-field-textual elementor-date-field" placeholder="Event Date" autocomplete="off" required>
-									</div>
-
 									<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-message elementor-col-100">
 										<input size="1" type="text" name="Message" id="form-field-message"
 											class="elementor-field elementor-size-sm elementor-field-textual" placeholder="How Can We Help You?">
@@ -1455,11 +1486,11 @@
 			</div>
 			<div class="elementor-element elementor-element-73f09bb elementor-widget elementor-widget-google_maps" data-id="73f09bb" data-element_type="widget" data-e-type="widget" data-widget_type="google_maps.default">
 				<div class="elementor-widget-container">
-					<div class="elementor-custom-embed">
-						<iframe loading="lazy"
-							src="https://maps.google.com/maps?q=290-A%2C%20U.E.T%20Cooperative%20Housing%20Society%2C%20College%20Road%2C%20Lahore&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near"
-							title="290-A, U.E.T Cooperative Housing Society, College Road, Lahore"
-							aria-label="290-A, U.E.T Cooperative Housing Society, College Road, Lahore"></iframe>
+					<a href="https://maps.app.goo.gl/hCkwc4N6Evo3CCD2A" target="_blank" rel="noopener"
+   style="display:block;text-align:center;padding:14px;font-weight:600;color:#008000;"></a>
+					<iframe loading="lazy"
+	src="https://maps.google.com/maps?q=Khush%20Bagh%20Farmhouse%20%26%20Event%20Lawn%2C%20290-A%20College%20Rd%2C%20Lahore&amp;z=17&amp;output=embed"
+	title="Khush Bagh Farmhouse &amp; Event Lawn, 290-A College Rd, Lahore"></iframe>
 					</div>
 				</div>
 			</div>
@@ -1667,6 +1698,7 @@
 			});
 		});
 	</script>
+	<link rel="stylesheet" href="/responsive.css">
 </body>
 
 </html>
