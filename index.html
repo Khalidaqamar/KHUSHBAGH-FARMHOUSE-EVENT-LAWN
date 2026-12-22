@@ -7,7 +7,7 @@
 	<title>KHUSHBAGH FARMHOUSE &amp; EVENT LAWN – جہاں خوشی کھلتی ہے</title>
 	<meta name="robots" content="max-image-preview:large">
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
-	<link rel="stylesheet" href="thank-you.css">
+
 
 	<style id="wp-img-auto-sizes-contain-inline-css">
 		img:is([sizes=auto i], [sizes^="auto," i]) {
@@ -3119,6 +3119,70 @@
 			max-height: 280px;
 		}
 	</style>
+
+	<style>
+		.kb-address {
+			display: block;
+			text-align: center;
+			padding: 14px;
+			font-weight: 600;
+			color: #008000;
+		}
+
+		.elementor-element-54ac5e6 img {
+			cursor: pointer;
+		}
+
+		#kb-box {
+			position: fixed;
+			inset: 0;
+			z-index: 99999;
+			background: rgba(0, 0, 0, .92);
+			display: none;
+			align-items: center;
+			justify-content: center;
+		}
+
+		#kb-box.open {
+			display: flex;
+		}
+
+		#kb-box img {
+			max-width: 88vw;
+			max-height: 85vh;
+		}
+
+		#kb-box button {
+			position: absolute;
+			background: none;
+			border: 0;
+			color: #fff;
+			font-size: 44px;
+			padding: 10px 18px;
+			cursor: pointer;
+		}
+
+		#kb-close {
+			top: 10px;
+			right: 10px;
+		}
+
+		#kb-prev {
+			left: 5px;
+		}
+
+		#kb-next {
+			right: 5px;
+		}
+	</style>
+
+	<div id="kb-box" role="dialog" aria-label="Project gallery">
+		<button type="button" id="kb-close" aria-label="Close">&times;</button>
+		<button type="button" id="kb-prev" aria-label="Previous">&#10094;</button>
+		<img id="kb-img" alt="Gallery photo">
+		<button type="button" id="kb-next" aria-label="Next">&#10095;</button>
+	</div>
+
 </head>
 
 <body
@@ -3722,7 +3786,7 @@
 					<div class="elementor-widget-container">
 						<form action="https://formsubmit.co/hello@khushbagh.pk" method="POST">
 
-							
+
 
 							<div class="elementor-form-fields-wrapper elementor-labels-above">
 								<div
@@ -3814,7 +3878,7 @@
 									<input size="1" type="text" name="Message" id="form-field-field_c7bd7cb"
 										class="elementor-field elementor-size-sm  elementor-field-textual"
 										placeholder="How Can We Help You?">
-								</div>							
+								</div>
 								<div
 									class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
 									<button class="elementor-button elementor-size-sm" type="submit">
@@ -4160,7 +4224,7 @@
 	<script id="wp-hooks-js" src="/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
 	<script id="wp-i18n-js" src="/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
 	<script id="wp-i18n-js-after">
-		wp.i18n.setLocaleData({'text direction\u0004ltr': ['ltr']});
+			wp.i18n.setLocaleData({'text direction\u0004ltr': ['ltr']});
 		//# sourceURL=wp-i18n-js-after
 	</script>
 	<script id="swv-js" src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.2.5"></script>
@@ -4185,7 +4249,7 @@
 	<script id="jquery-ui-core-js" src="/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
 	<script id="elementor-frontend-js-before">
 		var elementorFrontendConfig = {"environmentMode": {"edit": false, "wpPreview": false, "isScriptDebug": false}, "i18n": {"shareOnFacebook": "Share on Facebook", "shareOnX": "Share on X", "pinIt": "Pin it", "download": "Download", "downloadImage": "Download image", "fullscreen": "Fullscreen", "zoom": "Zoom", "share": "Share", "playVideo": "Play Video", "previous": "Previous", "next": "Next", "close": "Close", "a11yCarouselPrevSlideMessage": "Previous slide", "a11yCarouselNextSlideMessage": "Next slide", "a11yCarouselFirstSlideMessage": "This is the first slide", "a11yCarouselLastSlideMessage": "This is the last slide", "a11yCarouselPaginationBulletMessage": "Go to slide"}, "is_rtl": false, "breakpoints": {"xs": 0, "sm": 480, "md": 768, "lg": 1025, "xl": 1440, "xxl": 1600}, "responsive": {"breakpoints": {"mobile": {"label": "Mobile Portrait", "value": 767, "default_value": 767, "direction": "max", "is_enabled": true}, "mobile_extra": {"label": "Mobile Landscape", "value": 880, "default_value": 880, "direction": "max", "is_enabled": false}, "tablet": {"label": "Tablet Portrait", "value": 1024, "default_value": 1024, "direction": "max", "is_enabled": true}, "tablet_extra": {"label": "Tablet Landscape", "value": 1200, "default_value": 1200, "direction": "max", "is_enabled": false}, "laptop": {"label": "Laptop", "value": 1366, "default_value": 1366, "direction": "max", "is_enabled": false}, "widescreen": {"label": "Widescreen", "value": 2400, "default_value": 2400, "direction": "min", "is_enabled": false}}, "hasCustomBreakpoints": false}, "version": "4.4.0", "is_static": false, "experimentalFeatures": {"e_font_icon_svg": true, "additional_custom_breakpoints": true, "container": true, "theme_builder_v2": true, "e_mcp_revision_snapshots": true, "nested-elements": true, "e_atomic_elements": true, "e_opt_in_v4": true, "import-export-customization": true, "e_pro_atomic_form": true, "mega-menu": true, "e_pro_variables": true, "e_pro_interactions": true}, "urls": {"assets": "\/wp-content\/plugins\/elementor\/assets\/", "ajaxurl": "\/wp-admin\/admin-ajax.php", "uploadUrl": "\/wp-content\/uploads"}, "nonces": {"floatingButtonsClickTracking": "2510e84a94", "atomicFormsSendForm": "16543acfaf"}, "swiperClass": "swiper", "settings": {"page": [], "editorPreferences": []}, "kit": {"active_breakpoints": ["viewport_mobile", "viewport_tablet"], "global_image_lightbox": "yes", "lightbox_enable_counter": "yes", "lightbox_enable_fullscreen": "yes", "lightbox_enable_zoom": "yes", "lightbox_enable_share": "yes", "lightbox_title_src": "title", "lightbox_description_src": "description"}, "post": {"id": 82, "title": "KHUSHBAGH%20FARMHOUSE%20%26%20EVENT%20LAWN%20%E2%80%93%20%D8%AC%DB%81%D8%A7%DA%BA%20%D8%AE%D9%88%D8%B4%DB%8C%20%DA%A9%DA%BE%D9%84%D8%AA%DB%8C%20%DB%81%DB%92", "excerpt": "", "featuredImage": false}};
-		//# sourceURL=elementor-frontend-js-before
+				//# sourceURL=elementor-frontend-js-before
 	</script>
 	<script id="elementor-frontend-js" src="/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.0"></script>
 	<script id="smartmenus-js"
@@ -4201,7 +4265,7 @@
 	<script id="js-cookie-js" src="/wp-content/themes/woodmart/js/js.cookie.min.js?ver=5.3.4"></script>
 	<script id="woodmart-theme-js-extra">
 		var woodmart_settings = {"photoswipe_close_on_scroll": "1", "woocommerce_ajax_add_to_cart": "yes", "variation_gallery_storage_method": "old", "elementor_no_gap": "enabled", "adding_to_cart": "Processing", "added_to_cart": "Product was successfully added to your cart.", "continue_shopping": "Continue shopping", "view_cart": "View Cart", "go_to_checkout": "Checkout", "loading": "Loading...", "countdown_days": "days", "countdown_hours": "hr", "countdown_mins": "min", "countdown_sec": "sc", "cart_url": "", "ajaxurl": "/wp-admin/admin-ajax.php", "add_to_cart_action": "widget", "added_popup": "no", "categories_toggle": "yes", "enable_popup": "no", "popup_delay": "2000", "popup_event": "time", "popup_scroll": "1000", "popup_pages": "0", "promo_popup_hide_mobile": "yes", "product_images_captions": "no", "ajax_add_to_cart": "1", "all_results": "View all results", "product_gallery": {"images_slider": true, "thumbs_slider": {"enabled": true, "position": "bottom", "items": {"desktop": 4, "tablet_landscape": 3, "tablet": 4, "mobile": 3, "vertical_items": 3}}}, "zoom_enable": "yes", "ajax_scroll": "yes", "ajax_scroll_class": ".main-page-wrapper", "ajax_scroll_offset": "100", "infinit_scroll_offset": "300", "product_slider_auto_height": "no", "price_filter_action": "click", "product_slider_autoplay": "", "close": "Close (Esc)", "share_fb": "Share on Facebook", "pin_it": "Pin it", "tweet": "Tweet", "download_image": "Download image", "cookies_version": "1", "header_banner_version": "1", "promo_version": "1", "header_banner_close_btn": "1", "header_banner_enabled": "", "whb_header_clone": "\n    \u003Cdiv class=\"whb-sticky-header whb-clone whb-main-header \u003C%wrapperClasses%\u003E\"\u003E\n        \u003Cdiv class=\"\u003C%cloneClass%\u003E\"\u003E\n            \u003Cdiv class=\"container\"\u003E\n                \u003Cdiv class=\"whb-flex-row whb-general-header-inner\"\u003E\n                    \u003Cdiv class=\"whb-column whb-col-left whb-visible-lg\"\u003E\n                        \u003C%.site-logo%\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\"whb-column whb-col-center whb-visible-lg\"\u003E\n                        \u003C%.main-nav%\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\"whb-column whb-col-right whb-visible-lg\"\u003E\n                        \u003C%.woodmart-header-links%\u003E\n                        \u003C%.search-button:not(.mobile-search-icon)%\u003E\n\t\t\t\t\t\t\u003C%.woodmart-wishlist-info-widget%\u003E\n                        \u003C%.woodmart-compare-info-widget%\u003E\n                        \u003C%.woodmart-shopping-cart%\u003E\n                        \u003C%.full-screen-burger-icon%\u003E\n                    \u003C/div\u003E\n                    \u003C%.whb-mobile-left%\u003E\n                    \u003C%.whb-mobile-center%\u003E\n                    \u003C%.whb-mobile-right%\u003E\n                \u003C/div\u003E\n            \u003C/div\u003E\n        \u003C/div\u003E\n    \u003C/div\u003E\n", "pjax_timeout": "5000", "split_nav_fix": "", "shop_filters_close": "no", "woo_installed": "", "base_hover_mobile_click": "no", "centered_gallery_start": "1", "quickview_in_popup_fix": "", "disable_nanoscroller": "enable", "one_page_menu_offset": "150", "hover_width_small": "1", "is_multisite": "", "current_blog_id": "1", "swatches_scroll_top_desktop": "", "swatches_scroll_top_mobile": "", "lazy_loading_offset": "0", "add_to_cart_action_timeout": "no", "add_to_cart_action_timeout_number": "3", "single_product_variations_price": "no", "google_map_style_text": "Custom style", "quick_shop": "yes", "sticky_product_details_offset": "150", "preloader_delay": "300", "comment_images_upload_size_text": "Some files are too large. Allowed file size is 1 MB.", "comment_images_count_text": "You can upload up to 3 images to your review.", "comment_images_upload_mimes_text": "You are allowed to upload images only in png, jpeg formats.", "comment_images_added_count_text": "Added %s image(s)", "comment_images_upload_size": "1048576", "comment_images_count": "3", "comment_images_upload_mimes": {"jpg|jpeg|jpe": "image/jpeg", "png": "image/png"}, "home_url": "/", "shop_url": "", "age_verify": "no", "age_verify_expires": "30", "cart_redirect_after_add": "no", "swatches_labels_name": "no", "product_categories_placeholder": "Select a category", "product_categories_no_results": "No matches found", "cart_hash_key": "wc_cart_hash_f371f84a0d688713a2c128cdcb90cbc0", "fragment_name": "wc_fragments_f371f84a0d688713a2c128cdcb90cbc0"};
-		var woodmart_variation_gallery_data = null;
+			var woodmart_variation_gallery_data = null;
 		//# sourceURL=woodmart-theme-js-extra
 	</script>
 	<script id="woodmart-theme-js" src="/wp-content/themes/woodmart/js/functions-base.min.js?ver=5.3.4"></script>
@@ -4333,6 +4397,76 @@
 		</div>
 
 	</div>
+
+	<script>
+		document.addEventListener('DOMContentLoaded', function () {
+			var all = function (s) { return Array.from(document.querySelectorAll(s)); };
+
+
+			/* 1. Location and map */
+			var mapLink = 'https://maps.app.goo.gl/hCkwc4N6Evo3CCD2A';
+			all('.elementor-element-8efd780 a').forEach(function (a) { a.href = mapLink; a.target = '_blank'; });
+			var map = document.querySelector('.elementor-element-d55fce7 iframe');
+			if (map) {
+				var place = 'Khush Bagh Farmhouse & Event Lawn, 290-A College Rd, Lahore';
+				map.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(place) + '&z=17&output=embed';
+				map.title = place;
+				var address = document.createElement('a');
+				address.className = 'kb-address';
+				address.href = mapLink;
+				address.target = '_blank';
+				
+				map.parentNode.before(address);
+			}
+
+			/* 2. Gallery slideshow */
+			var photos = all('.elementor-element-54ac5e6 img');
+			var box = document.getElementById('kb-box');
+			var big = document.getElementById('kb-img');
+			var current = 0, timer;
+			function show(i) {
+				current = (i + photos.length) % photos.length;
+				big.src = photos[current].src;
+			}
+			function play() { clearInterval(timer); timer = setInterval(function () { show(current + 1); }, 4000); }
+			function close() { box.classList.remove('open'); clearInterval(timer); }
+			photos.forEach(function (p, i) {
+				p.addEventListener('click', function () { show(i); box.classList.add('open'); play(); });
+			});
+			document.getElementById('kb-close').onclick = close;
+			document.getElementById('kb-prev').onclick = function () { show(current - 1); play(); };
+			document.getElementById('kb-next').onclick = function () { show(current + 1); play(); };
+			box.addEventListener('click', function (e) { if (e.target === box) close(); });
+			document.addEventListener('keydown', function (e) {
+				if (!box.classList.contains('open')) return;
+				if (e.key === 'Escape') close();
+				if (e.key === 'ArrowLeft') show(current - 1);
+				if (e.key === 'ArrowRight') show(current + 1);
+			});
+
+			/* 3. Link images and titles to Moments */
+			var targets = '.elementor-82 .elementor-element-92dd7da img, .elementor-82 .elementor-element-92dd7da h3,' +
+				'.elementor-82 .elementor-element-accedb1 img, .elementor-82 .elementor-element-accedb1 h3';
+			if (location.pathname.indexOf('/services') === 0) {
+				targets = '[data-elementor-type="wp-page"] img';
+			}
+			all(targets).forEach(function (el) {
+				el.style.cursor = 'pointer';
+				el.addEventListener('click', function () { location.href = '/moments/'; });
+			});
+
+			/* 4. Required form fields */
+			['First name', 'Last name', 'Phone Number', 'Event Type', 'Number of Guest(s)', 'Event Date'].forEach(function (name) {
+				var field = document.querySelector('[name="' + name + '"]');
+				if (field) field.required = true;
+			});
+			var email = document.querySelector('[name="Email"]');
+			if (email) email.required = false;
+			var type = document.querySelector('[name="Event Type"]');
+			if (type) type.options[0].value = '';
+		});
+	</script>
+
 </body>
 
 </html>

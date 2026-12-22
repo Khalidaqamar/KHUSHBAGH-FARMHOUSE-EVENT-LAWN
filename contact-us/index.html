@@ -8,7 +8,7 @@
 	<title>CONTACT US – KHUSHBAGH FARMHOUSE &amp; EVENT LAWN</title>
 	<meta name="robots" content="max-image-preview:large">
 	<link rel="dns-prefetch" href="//fonts.googleapis.com">
-	<link rel="stylesheet" href="thank-you.css">
+	
 
 	<style id="wp-img-auto-sizes-contain-inline-css">
 		img:is([sizes=auto i], [sizes^="auto," i]) {
@@ -951,6 +951,34 @@
 
 	<!-- KEEP THIS LAST so the layout fix overrides everything above -->
 	<style id="contact-fix-css">
+		/* Contact banner: height follows the text */
+.elementor-56 .elementor-element.elementor-element-dc72784 {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 120px 0 !important;
+}
+
+/* Remove the spacers that created the empty space */
+.elementor-56 .elementor-element-e1367aa,
+.elementor-56 .elementor-element-eda1279 {
+  display: none !important;
+}
+
+/* Remove the negative margin that pulled the text up */
+.elementor-56 .elementor-element.elementor-element-e3b2587 > .elementor-widget-container {
+  margin: 0 !important;
+}
+.elementor-56 .elementor-element-e3b2587 h1 {
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .elementor-56 .elementor-element.elementor-element-dc72784 { padding: 45px 0 !important; }
+}
 /* ===== Contact page fix: no negative margins, everything flows naturally ===== */
 
 /* Two columns: info on the left, form on the right */
@@ -1455,6 +1483,8 @@
 			</div>
 			<div class="elementor-element elementor-element-73f09bb elementor-widget elementor-widget-google_maps" data-id="73f09bb" data-element_type="widget" data-e-type="widget" data-widget_type="google_maps.default">
 				<div class="elementor-widget-container">
+					<a href="https://maps.app.goo.gl/hCkwc4N6Evo3CCD2A" target="_blank" rel="noopener"
+   style="display:block;text-align:center;padding:14px;font-weight:600;color:#008000;"></a>
 					<div class="elementor-custom-embed">
 						<iframe loading="lazy"
 							src="https://maps.google.com/maps?q=290-A%2C%20U.E.T%20Cooperative%20Housing%20Society%2C%20College%20Road%2C%20Lahore&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near"
